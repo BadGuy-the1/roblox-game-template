@@ -1,0 +1,13 @@
+interface:
+  display_name: "Roblox Game Design"
+  short_description: "Design implementable Roblox game systems"
+  default_prompt: "Use $roblox-game-design to turn this Roblox concept or mechanic into an implementable, testable game design."
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "Roblox_Studio"
+      description: "Roblox Studio MCP server for reverse-documenting and validating existing game systems"
+
+policy:
+  allow_implicit_invocation: true

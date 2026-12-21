@@ -1,0 +1,13 @@
+interface:
+  display_name: "Roblox Game Balance"
+  short_description: "Model and audit Roblox game balance"
+  default_prompt: "Use $roblox-game-balance to model and audit this Roblox economy, progression, combat, or loot system."
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "Roblox_Studio"
+      description: "Roblox Studio MCP server for inspecting authoritative configuration and validating modeled behavior"
+
+policy:
+  allow_implicit_invocation: true

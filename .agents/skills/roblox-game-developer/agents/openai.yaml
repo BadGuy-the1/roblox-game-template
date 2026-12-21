@@ -1,0 +1,13 @@
+interface:
+  display_name: "Roblox Game Developer"
+  short_description: "Build secure, tested Roblox game systems"
+  default_prompt: "Use $roblox-game-developer to implement this Roblox feature end to end and verify it in Studio."
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "Roblox_Studio"
+      description: "Roblox Studio MCP server for live game inspection, editing, and verification"
+
+policy:
+  allow_implicit_invocation: true
